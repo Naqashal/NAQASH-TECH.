@@ -1,0 +1,2137 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="wnxbmPuiWi72qo025_IJGO7yGQzj6DmBvKZkSK7pf7Y" />
+  <meta name="description" content="NAQASH TECH Official VIP Digital Store & Cyber Portfolio — Gemini Pro 18 Months Super Deal, Custom Websites, Admin Panels, Named Android APKs, Video Editing & Social Media Services from Attock Mirza." />
+  <meta name="keywords" content="NAQASH TECH, Naqash Tech Store, Attock Mirza, Web Developer Pakistan, Custom APK Builder, Gemini Pro Offer, Digital Store Pakistan, Video Developer" />
+  <meta name="author" content="NAQASH TECH" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="NAQASH TECH | VIP Digital Store & Cyber Portfolio" />
+  <meta property="og:description" content="Official Digital Store & Portfolio by NAQASH TECH (Attock Mirza). Custom Websites, Named APKs, AI Deals & Digital Solutions." />
+  <meta property="og:image" content="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#05070a" />
+  <title>NAQASH TECH | VIP Digital Store & Cyber Portfolio</title>
+
+  <!-- Dynamic PWA Manifest Link -->
+  <link id="pwa-manifest" rel="manifest" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Orbitron, Poppins, Share Tech Mono, Noto Nastaliq Urdu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            orbitron: ['Orbitron', 'sans-serif'],
+            poppins: ['Poppins', 'sans-serif'],
+            mono: ['Share Tech Mono', 'monospace'],
+            urdu: ['Noto Nastaliq Urdu', 'serif'],
+          },
+          colors: {
+            cyberDark: '#05070a',
+            cyberNavy: '#0b101b',
+            neonGreen: '#00ff88',
+            electricCyan: '#00f3ff',
+            vipGold: '#ffd700',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --primary-accent: #00ff88;
+      --secondary-accent: #00f3ff;
+      --gold-accent: #ffd700;
+      --primary-rgb: 0, 255, 136;
+      --secondary-rgb: 0, 243, 255;
+    }
+
+    body {
+      background: radial-gradient(circle at 15% 15%, #0f172a 0%, #05070a 55%, #030407 100%);
+      color: #e2e8f0;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+      padding-bottom: 90px;
+    }
+
+    /* Animated Cyber Grid Background */
+    .cyber-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(var(--primary-rgb), 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(var(--secondary-rgb), 0.04) 1px, transparent 1px);
+    }
+
+    /* Glassmorphism Cards */
+    .glass-card {
+      background: rgba(11, 16, 27, 0.76);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(var(--primary-rgb), 0.24);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.65), inset 0 0 18px rgba(var(--secondary-rgb), 0.04);
+      transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary-accent);
+      box-shadow: 0 12px 36px rgba(var(--primary-rgb), 0.22), inset 0 0 22px rgba(var(--secondary-rgb), 0.08);
+    }
+
+    /* Neon Text & Shimmer */
+    .neon-text-primary {
+      color: var(--primary-accent);
+      text-shadow: 0 0 10px rgba(var(--primary-rgb), 0.65), 0 0 24px rgba(var(--primary-rgb), 0.35);
+    }
+
+    .neon-text-secondary {
+      color: var(--secondary-accent);
+      text-shadow: 0 0 10px rgba(var(--secondary-rgb), 0.65);
+    }
+
+    .brand-shimmer {
+      background: linear-gradient(90deg, var(--primary-accent), #ffffff, var(--secondary-accent), var(--gold-accent), var(--primary-accent));
+      background-size: 250% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerFlow 4s linear infinite;
+    }
+
+    @keyframes shimmerFlow {
+      0% { background-position: 0% center; }
+      100% { background-position: 250% center; }
+    }
+
+    /* Top Avatar VIP Ring Pulse */
+    .top-dp-ring {
+      position: relative;
+      border-radius: 50%;
+      padding: 2px;
+      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent), var(--gold-accent));
+      animation: pulseRing 2.5s infinite ease-in-out;
+    }
+
+    @keyframes pulseRing {
+      0%, 100% { box-shadow: 0 0 8px rgba(var(--primary-rgb), 0.6); }
+      50% { box-shadow: 0 0 18px rgba(var(--secondary-rgb), 0.9), 0 0 28px rgba(var(--primary-rgb), 0.5); }
+    }
+
+    /* Main Hero DP Frame: Square/Portrait with Rounded Top Corners & Crisp Bottom */
+    .hero-dp-wrapper {
+      position: relative;
+      border-radius: 32px 32px 6px 6px;
+      padding: 4px;
+      background: linear-gradient(160deg, var(--primary-accent) 0%, var(--secondary-accent) 50%, var(--gold-accent) 100%);
+      box-shadow: 0 0 35px rgba(var(--primary-rgb), 0.35), 0 0 65px rgba(var(--secondary-rgb), 0.2);
+      overflow: hidden;
+    }
+
+    .hero-dp-inner {
+      position: relative;
+      border-radius: 28px 28px 4px 4px;
+      overflow: hidden;
+      background: #05070a;
+    }
+
+    /* Medical ECG Heartbeat Pulse Line Animation */
+    .ecg-svg-path {
+      stroke-dasharray: 650;
+      stroke-dashoffset: 650;
+      animation: ecgHeartbeat 2.3s linear infinite;
+      filter: drop-shadow(0 0 6px var(--primary-accent)) drop-shadow(0 0 14px var(--secondary-accent));
+    }
+
+    @keyframes ecgHeartbeat {
+      0% {
+        stroke-dashoffset: 650;
+        opacity: 0.25;
+      }
+      18% {
+        opacity: 1;
+      }
+      82% {
+        opacity: 1;
+      }
+      100% {
+        stroke-dashoffset: 0;
+        opacity: 0.2;
+      }
+    }
+
+    /* Cyber Scanning Laser Line */
+    .cyber-scanline {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--secondary-accent), var(--primary-accent), transparent);
+      box-shadow: 0 0 14px var(--secondary-accent);
+      animation: scanMove 3.6s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 15;
+    }
+
+    @keyframes scanMove {
+      0%, 100% { top: 4%; opacity: 0.3; }
+      50% { top: 92%; opacity: 0.95; }
+    }
+
+    /* Typewriter Cursor */
+    .cursor-blink {
+      display: inline-block;
+      width: 3px;
+      height: 1.1em;
+      background-color: var(--primary-accent);
+      margin-left: 4px;
+      vertical-align: middle;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* Rotating Cyber Orbit Ring for Skills */
+    .orbit-spin {
+      animation: spinSlow 10s linear infinite;
+    }
+    .orbit-spin-reverse {
+      animation: spinSlow 14s linear infinite reverse;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Dual-Row Instagram-Style Horizontal Marquee Reviews */
+    .reviews-marquee-container {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+    }
+
+    .reviews-track {
+      display: flex;
+      gap: 1rem;
+      width: max-content;
+      animation: marqueeScrollLeft 38s linear infinite;
+    }
+
+    .reviews-track-reverse {
+      display: flex;
+      gap: 1rem;
+      width: max-content;
+      animation: marqueeScrollRight 42s linear infinite;
+    }
+
+    .reviews-track:hover,
+    .reviews-track:active,
+    .reviews-track-reverse:hover,
+    .reviews-track-reverse:active {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScrollLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @keyframes marqueeScrollRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+
+    /* Hide Horizontal Scrollbar on Tabs */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #05070a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(var(--primary-rgb), 0.4);
+      border-radius: 9999px;
+    }
+
+    /* VIP Glow Button */
+    .btn-vip {
+      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
+      color: #04070b;
+      font-weight: 700;
+      box-shadow: 0 0 18px rgba(var(--primary-rgb), 0.45);
+      transition: all 0.25s ease;
+    }
+
+    .btn-vip:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 28px rgba(var(--primary-rgb), 0.75);
+    }
+
+    /* Toast Notification Slide (Bottom-Left/Right) */
+    .toast-enter {
+      transform: translateX(0) !important;
+      opacity: 1 !important;
+    }
+
+    /* Super Deal Offer Glowing Red Animation */
+    .super-deal-card {
+      background: linear-gradient(145deg, rgba(50, 5, 14, 0.92), rgba(15, 7, 15, 0.94));
+      border: 2px solid #ff1e42 !important;
+      box-shadow: 0 0 24px rgba(255, 30, 66, 0.65), inset 0 0 22px rgba(255, 30, 66, 0.28);
+      animation: superDealPulse 1.6s infinite alternate ease-in-out;
+    }
+
+    .super-deal-card:hover {
+      transform: translateY(-6px) scale(1.015);
+      box-shadow: 0 0 42px rgba(255, 30, 66, 0.95), 0 0 65px rgba(255, 215, 0, 0.4), inset 0 0 30px rgba(255, 30, 66, 0.45);
+    }
+
+    @keyframes superDealPulse {
+      0% {
+        border-color: #ff1e42;
+        box-shadow: 0 0 18px rgba(255, 30, 66, 0.5), inset 0 0 15px rgba(255, 30, 66, 0.22);
+      }
+      100% {
+        border-color: #ff758f;
+        box-shadow: 0 0 38px rgba(255, 30, 66, 0.92), 0 0 18px rgba(255, 215, 0, 0.45), inset 0 0 26px rgba(255, 30, 66, 0.38);
+      }
+    }
+
+    .super-deal-badge {
+      background: linear-gradient(90deg, #ff0844, #ffb199, #ff0844);
+      background-size: 200% auto;
+      color: #ffffff;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+      box-shadow: 0 0 16px rgba(255, 8, 68, 0.9);
+      animation: shimmerFlow 2s linear infinite;
+    }
+
+    .btn-super-deal {
+      background: linear-gradient(135deg, #ff0844, #ff4b2b);
+      color: #ffffff;
+      font-weight: 800;
+      box-shadow: 0 0 18px rgba(255, 8, 68, 0.7);
+      transition: all 0.25s ease;
+    }
+
+    .btn-super-deal:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 30px rgba(255, 8, 68, 0.98);
+    }
+
+    /* Top Sticky Red Glowing Offer Ticker Line */
+    .offer-ticker-bar {
+      background: linear-gradient(90deg, #450410 0%, #a30724 50%, #450410 100%);
+      border-bottom: 1px solid rgba(255, 59, 92, 0.85);
+      box-shadow: 0 4px 22px rgba(255, 8, 68, 0.5);
+    }
+
+    .offer-ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerSlide 24s linear infinite;
+    }
+
+    .offer-ticker-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerSlide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+  </style>
+</head>
+<body class="cyber-grid selection:bg-emerald-400 selection:text-black">
+
+  <!-- ==================== 1. TOP FIXED HEADER ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#05070a]/90 backdrop-blur-xl border-b border-emerald-500/25 shadow-lg">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between">
+      
+      <!-- Top-Left Circular VIP Profile Picture + Animated Orbitron NAQASH TECH Logo -->
+      <a href="#home" class="flex items-center gap-2.5 sm:gap-3 group">
+        <div class="top-dp-ring w-11 h-11 flex-shrink-0 overflow-hidden">
+          <img 
+            src="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg" 
+            alt="NAQASH TECH DP"
+            onerror="this.src='https://placehold.co/100x100/0b101b/00ff88?text=NT'"
+            class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-300"
+          />
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5">
+            <span class="font-orbitron font-black text-base sm:text-xl tracking-wider brand-shimmer">
+              NAQASH TECH
+            </span>
+            <i class="fa-solid fa-circle-check text-xs text-cyan-400 drop-shadow-[0_0_6px_rgba(0,243,255,0.85)]"></i>
+          </div>
+          <span class="font-mono text-[10px] sm:text-xs text-emerald-400/90 tracking-widest flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+            VIP DIGITAL STORE
+          </span>
+        </div>
+      </a>
+
+      <!-- Right Controls: Install App PWA Button + Cart + 3-Dot VIP Menu -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 relative">
+        <!-- Install App Button -->
+        <button id="header-install-btn" onclick="triggerPWAInstall()"
+                class="flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-emerald-500/15 border border-emerald-400/45 text-emerald-300 hover:bg-emerald-500/25 hover:text-white text-[11px] sm:text-xs font-orbitron font-bold transition shadow-[0_0_12px_rgba(0,255,136,0.2)]">
+          <i class="fa-solid fa-download text-xs"></i>
+          <span>Install App</span>
+        </button>
+
+        <!-- Cart Button with Live Badge -->
+        <button onclick="toggleCartDrawer()" aria-label="Open Cart"
+                class="relative p-2.5 rounded-xl bg-slate-900/90 border border-cyan-500/35 text-cyan-300 hover:border-cyan-400 hover:text-white transition">
+          <i class="fa-solid fa-cart-shopping text-base"></i>
+          <span id="cart-badge" class="absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 rounded-full bg-gradient-to-r from-emerald-400 to-cyan-400 text-black font-mono font-bold text-xs flex items-center justify-center shadow-[0_0_10px_#00ff88]">
+            0
+          </span>
+        </button>
+
+        <!-- Three-Dot (⋮) VIP Dropdown Menu Trigger -->
+        <button id="three-dot-btn" onclick="toggleThreeDotMenu()" aria-label="VIP Menu"
+                class="w-10 h-10 rounded-xl bg-slate-900/90 border border-emerald-500/35 text-emerald-400 hover:bg-emerald-500/15 hover:border-emerald-400 flex items-center justify-center transition">
+          <i class="fa-solid fa-ellipsis-vertical text-lg"></i>
+        </button>
+
+        <!-- Three-Dot Dropdown Menu -->
+        <div id="three-dot-menu" class="hidden absolute right-0 top-14 w-64 rounded-2xl glass-card border border-emerald-400/45 p-2 z-50 shadow-2xl max-h-[82vh] overflow-y-auto">
+          <div class="px-3 py-2 border-b border-slate-700/60 mb-1">
+            <p class="font-orbitron text-xs font-bold text-amber-400">⚡ NAQASH TECH CONTROL</p>
+            <p class="font-mono text-[11px] text-slate-400">System v5.0 • Attock Mirza</p>
+          </div>
+          <a href="#home" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-house-signal w-4 text-emerald-400"></i> Home &amp; Hero
+          </a>
+          <a href="#vip-info" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-id-card-clip w-4 text-cyan-400"></i> VIP Info
+          </a>
+          <a href="#skills" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-microchip w-4 text-purple-400"></i> Skills
+          </a>
+          <a href="#store" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-store w-4 text-amber-400"></i> Store Services
+          </a>
+          <button onclick="closeThreeDotMenu(); openCustomOrderModal();" class="w-full text-left flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-wand-magic-sparkles w-4 text-pink-400"></i> Custom Order
+          </button>
+          <a href="#payment-methods" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-wallet w-4 text-emerald-400"></i> Payment Methods
+          </a>
+          <a href="#faq" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-circle-question w-4 text-cyan-400"></i> FAQ
+          </a>
+          <a href="#reviews" onclick="closeThreeDotMenu()" class="flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-200 hover:bg-emerald-500/15 hover:text-emerald-300 transition">
+            <i class="fa-solid fa-star w-4 text-yellow-400"></i> Reviews
+          </a>
+          <button onclick="closeThreeDotMenu(); triggerPWAInstall();" class="w-full text-left flex items-center gap-3 px-3 py-2 rounded-xl text-xs sm:text-sm text-emerald-300 font-semibold hover:bg-emerald-500/20 transition">
+            <i class="fa-solid fa-mobile-screen-button w-4 text-emerald-400"></i> Install App
+          </button>
+
+          <!-- Theme Accent Switcher inside 3-dot menu -->
+          <div class="mt-1.5 pt-2 border-t border-slate-700/60 px-3 py-1.5">
+            <span class="block font-mono text-[10px] text-slate-400 mb-1.5">NEON THEME ACCENT:</span>
+            <div class="flex items-center gap-2">
+              <button onclick="setThemeAccent('cyber')" class="flex-1 py-1.5 rounded-lg bg-emerald-500/20 border border-emerald-400 text-emerald-300 font-mono text-[11px] hover:bg-emerald-500/30">
+                Cyber Green
+              </button>
+              <button onclick="setThemeAccent('gold')" class="flex-1 py-1.5 rounded-lg bg-amber-500/20 border border-amber-400 text-amber-300 font-mono text-[11px] hover:bg-amber-500/30">
+                Royal Gold
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 2. STICKY RED GLOWING OFFER TICKER STRIP ==================== -->
+    <a href="#store" onclick="focusGeminiOffer()" class="offer-ticker-bar block w-full overflow-hidden py-1.5 cursor-pointer">
+      <div class="offer-ticker-track font-orbitron text-[11px] sm:text-xs font-bold tracking-wider text-white">
+        <span class="mx-6 flex items-center gap-2">
+          🔥 LIMITED SUPER DEAL OFFER: GEMINI PRO FOR 18 MONTHS SIRF <span class="text-amber-300 underline">RS. 1,599</span> MEIN — ABHI ORDER KAREIN! 🔥 | ⚡ INSTANT ACTIVATION &amp; 24/7 SUPPORT BY NAQASH TECH ⚡
+        </span>
+        <span class="mx-6 flex items-center gap-2">
+          🔥 LIMITED SUPER DEAL OFFER: GEMINI PRO FOR 18 MONTHS SIRF <span class="text-amber-300 underline">RS. 1,599</span> MEIN — ABHI ORDER KAREIN! 🔥 | ⚡ INSTANT ACTIVATION &amp; 24/7 SUPPORT BY NAQASH TECH ⚡
+        </span>
+        <span class="mx-6 flex items-center gap-2">
+          🔥 LIMITED SUPER DEAL OFFER: GEMINI PRO FOR 18 MONTHS SIRF <span class="text-amber-300 underline">RS. 1,599</span> MEIN — ABHI ORDER KAREIN! 🔥 | ⚡ INSTANT ACTIVATION &amp; 24/7 SUPPORT BY NAQASH TECH ⚡
+        </span>
+      </div>
+    </a>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION (MAIN DP + MEDICAL ECG LINE + ROLE BADGE) ==================== -->
+  <section id="home" class="pt-32 pb-10 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col items-center text-center">
+      
+      <!-- Top Status Pill -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-cyan-500/35 mb-6 shadow-[0_0_20px_rgba(0,243,255,0.15)]">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span class="font-mono text-xs sm:text-sm text-cyan-300 tracking-wider">SYSTEM ONLINE • 24/7 INSTANT DELIVERY</span>
+      </div>
+
+      <!-- Main Hero Image: Square/Rectangular Card with Rounded Top Corners (32px 32px 6px 6px) & Medical ECG Pulse Line -->
+      <div class="relative w-64 sm:w-72 md:w-80 mx-auto mb-6">
+        <div class="absolute -inset-3 bg-gradient-to-tr from-emerald-500/30 via-cyan-500/20 to-amber-400/25 blur-2xl rounded-t-[40px] -z-10"></div>
+
+        <div class="hero-dp-wrapper">
+          <div class="hero-dp-inner aspect-[4/4.3]">
+            <!-- Cyber Scanning Laser Line -->
+            <div class="cyber-scanline"></div>
+
+            <!-- Main User Image -->
+            <img 
+              src="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg" 
+              alt="NAQASH TECH Main Profile"
+              onerror="this.src='https://placehold.co/400x430/0b101b/00ff88?text=NAQASH+TECH'"
+              class="w-full h-full object-cover object-center"
+            />
+
+            <!-- Dark Gradient Vignette at Bottom for ECG Visibility -->
+            <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#05070a] via-[#05070a]/75 to-transparent z-10"></div>
+
+            <!-- Medical ECG Heartbeat Line Animation Sweeping Across Frame -->
+            <div class="absolute inset-x-0 bottom-3 z-20 px-2">
+              <div class="flex items-center justify-between px-2 mb-0.5">
+                <span class="font-mono text-[10px] text-emerald-400 tracking-widest flex items-center gap-1">
+                  <i class="fa-solid fa-heart-pulse text-rose-500 animate-pulse"></i> BIO-PULSE: 98 BPM
+                </span>
+                <span class="font-mono text-[10px] text-cyan-300">VERIFIED ADMIN</span>
+              </div>
+              <svg viewBox="0 0 360 65" class="w-full h-12 overflow-visible">
+                <line x1="0" y1="35" x2="360" y2="35" stroke="rgba(0, 243, 255, 0.2)" stroke-width="1" stroke-dasharray="4 4" />
+                <path 
+                  class="ecg-svg-path"
+                  fill="none" 
+                  stroke="url(#ecgGradient)" 
+                  stroke-width="3" 
+                  stroke-linecap="round" 
+                  stroke-linejoin="round"
+                  d="M0,35 L55,35 L68,26 L78,35 L95,35 L105,8 L116,60 L128,4 L139,48 L148,35 L175,35 L188,24 L200,35 L225,35 L235,10 L246,58 L258,6 L269,46 L278,35 L315,35 L328,26 L340,35 L360,35" 
+                />
+                <defs>
+                  <linearGradient id="ecgGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00f3ff" />
+                    <stop offset="50%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#ffd700" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Title -->
+      <h1 class="font-orbitron font-black text-3xl sm:text-5xl md:text-6xl tracking-wider brand-shimmer mb-3">
+        NAQASH TECH
+      </h1>
+
+      <!-- Dynamic Typewriter Role Badge Directly Below Main DP -->
+      <div class="h-11 sm:h-12 flex items-center justify-center px-5 py-2 rounded-2xl bg-slate-900/85 border border-emerald-500/40 shadow-[0_0_25px_rgba(0,255,136,0.2)] mb-6">
+        <span class="font-mono text-emerald-400 mr-2 text-sm sm:text-base">&gt;_</span>
+        <span id="typewriter-role" class="font-orbitron font-bold text-sm sm:text-lg md:text-xl tracking-wider neon-text-secondary">
+          I AM A HACKER
+        </span>
+        <span class="cursor-blink"></span>
+      </div>
+
+      <!-- Hero Action Buttons -->
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+        <a href="#store" class="px-6 py-3.5 rounded-2xl btn-vip font-orbitron text-xs sm:text-sm tracking-wider flex items-center gap-2">
+          <i class="fa-solid fa-bolt"></i> EXPLORE VIP STORE
+        </a>
+        <button onclick="openCustomOrderModal()"
+                class="px-6 py-3.5 rounded-2xl bg-slate-900/95 border border-amber-400/55 text-amber-300 hover:bg-amber-500/15 hover:text-white font-orbitron text-xs sm:text-sm font-bold tracking-wider flex items-center gap-2 transition">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> REQUEST CUSTOM PROJECT
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. VIP INFORMATION CARD ==================== -->
+  <section id="vip-info" class="py-8 px-4 sm:px-6 max-w-4xl mx-auto">
+    <div class="glass-card rounded-3xl p-5 sm:p-8 relative overflow-hidden border border-emerald-400/35">
+      <div class="absolute top-0 right-0 px-4 py-1.5 bg-gradient-to-l from-amber-400/25 to-transparent border-b border-l border-amber-400/40 rounded-bl-2xl">
+        <span class="font-mono text-xs text-amber-300 font-bold tracking-wider">★ VIP PROFILE CARD</span>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-8">
+        <!-- Left: DP Thumbnail in Matching Rounded-Top Square Frame -->
+        <div class="w-32 h-36 sm:w-40 sm:h-44 flex-shrink-0 rounded-t-[28px] rounded-b-[6px] p-1 bg-gradient-to-b from-emerald-400 via-cyan-400 to-amber-400 shadow-[0_0_25px_rgba(0,255,136,0.3)]">
+          <img 
+            src="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg" 
+            alt="Naqash Tech Avatar"
+            onerror="this.src='https://placehold.co/200x220/0b101b/00ff88?text=NAQASH'"
+            class="w-full h-full object-cover rounded-t-[24px] rounded-b-[4px]"
+          />
+        </div>
+
+        <!-- Right: Structured Information Details -->
+        <div class="flex-1 w-full text-center md:text-left">
+          <h2 class="font-orbitron font-bold text-xl sm:text-2xl text-white mb-1 flex items-center justify-center md:justify-start gap-2">
+            <span>OWNER INFORMATION</span>
+            <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono border border-emerald-400/40">VERIFIED</span>
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-400 mb-5">Official Digital Services, Custom Development &amp; Social Media Solutions</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+            <!-- Name -->
+            <div class="p-3 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-emerald-400/50 transition">
+              <span class="block font-mono text-[11px] text-emerald-400 uppercase">Name</span>
+              <span class="font-orbitron font-bold text-sm sm:text-base text-white">NAQASH TECH</span>
+            </div>
+
+            <!-- Location -->
+            <div class="p-3 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-cyan-400/50 transition">
+              <span class="block font-mono text-[11px] text-cyan-400 uppercase">Location</span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold text-sm sm:text-base text-white">Attock Mirza</span>
+                <span class="font-urdu text-sm text-amber-300">اٹک مرزا</span>
+              </div>
+            </div>
+
+            <!-- Age -->
+            <div class="p-3 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-amber-400/50 transition">
+              <span class="block font-mono text-[11px] text-amber-400 uppercase">Age</span>
+              <span class="font-mono font-bold text-sm sm:text-base text-white">22 Years</span>
+            </div>
+
+            <!-- Contact Number -->
+            <div class="p-3 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-emerald-400/50 transition flex items-center justify-between">
+              <div>
+                <span class="block font-mono text-[11px] text-emerald-400 uppercase">Contact Number</span>
+                <span class="font-mono font-bold text-sm sm:text-base text-white">03115414770</span>
+              </div>
+              <button onclick="copyText('03115414770', 'Number copied!')" class="p-2 rounded-xl bg-slate-800 hover:bg-emerald-500/20 text-emerald-300 text-xs transition" title="Copy Number">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Gmail -->
+            <div class="sm:col-span-2 p-3 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-cyan-400/50 transition flex items-center justify-between">
+              <div class="overflow-hidden">
+                <span class="block font-mono text-[11px] text-cyan-400 uppercase">Official Gmail</span>
+                <span class="font-mono text-xs sm:text-sm text-white truncate block">naqash78780@gmail.com</span>
+              </div>
+              <button onclick="copyText('naqash78780@gmail.com', 'Gmail copied!')" class="p-2 rounded-xl bg-slate-800 hover:bg-cyan-500/20 text-cyan-300 text-xs transition flex-shrink-0" title="Copy Gmail">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Contact For Work & Request Custom Project CTAs -->
+          <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="https://wa.me/923115414770?text=Assalam-o-Alaikum%20NAQASH%20TECH!%20I%20want%20to%20contact%20you%20for%20work." target="_blank"
+               class="py-3.5 px-5 rounded-2xl btn-vip font-orbitron text-xs sm:text-sm tracking-wider flex items-center justify-center gap-2 shadow-lg">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>CONTACT FOR WORK</span>
+            </a>
+            <button onclick="openCustomOrderModal()"
+                    class="py-3.5 px-5 rounded-2xl bg-slate-900 border border-amber-400/50 hover:bg-amber-500/15 text-amber-300 font-orbitron font-bold text-xs sm:text-sm tracking-wider flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>CUSTOM PROJECT</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. MODERN ANIMATED SKILLS SECTION ==================== -->
+  <section id="skills" class="py-10 px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-8">
+      <span class="font-mono text-xs text-cyan-400 tracking-widest uppercase">// NEXT-GEN CAPABILITIES</span>
+      <h2 class="font-orbitron font-black text-2xl sm:text-4xl text-white mt-1">
+        CYBER <span class="neon-text-primary">SKILLS</span> &amp; EXPERTISE
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-400 max-w-xl mx-auto mt-2">
+        Modern cyber-grid engineering, automation bots, Android builds, and high-retention VFX editing.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      
+      <!-- Skill 1: Cyber Security & Ethical Tools -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden group">
+        <div class="flex items-center justify-between mb-4">
+          <div class="relative w-14 h-14 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-2xl border-2 border-dashed border-emerald-400/60 orbit-spin"></div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center text-emerald-400 text-xl">
+              <i class="fa-solid fa-user-secret"></i>
+            </div>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300">
+            99% MASTERY
+          </span>
+        </div>
+        <h3 class="font-orbitron font-bold text-base sm:text-lg text-white mb-1.5 group-hover:text-emerald-300 transition">
+          Cyber Security &amp; Ethical Tools
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed mb-3">
+          Account protection, vulnerability diagnostics, private AI utilities, and digital security recovery systems.
+        </p>
+        <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden mb-3">
+          <div class="h-full bg-gradient-to-r from-emerald-400 to-cyan-400 w-[99%] animate-pulse"></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-emerald-300 border border-emerald-500/30">#CyberSecurity</span>
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-cyan-300 border border-cyan-500/30">#EthicalTools</span>
+        </div>
+      </div>
+
+      <!-- Skill 2: Full-Stack Web & Admin Panels -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden group">
+        <div class="flex items-center justify-between mb-4">
+          <div class="relative w-14 h-14 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-2xl border-2 border-dashed border-cyan-400/60 orbit-spin-reverse"></div>
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/15 flex items-center justify-center text-cyan-400 text-xl">
+              <i class="fa-solid fa-code"></i>
+            </div>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300">
+            98% FULL-STACK
+          </span>
+        </div>
+        <h3 class="font-orbitron font-bold text-base sm:text-lg text-white mb-1.5 group-hover:text-cyan-300 transition">
+          Full-Stack Web &amp; Admin Panels
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed mb-3">
+          High-speed cyberpunk e-commerce stores, custom dashboards, and full admin control panels.
+        </p>
+        <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden mb-3">
+          <div class="h-full bg-gradient-to-r from-cyan-400 to-blue-500 w-[98%] animate-pulse"></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-cyan-300 border border-cyan-500/30">#WebDev</span>
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-amber-300 border border-amber-500/30">#AdminPanel</span>
+        </div>
+      </div>
+
+      <!-- Skill 3: Android APK & App Development -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden group">
+        <div class="flex items-center justify-between mb-4">
+          <div class="relative w-14 h-14 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-2xl border-2 border-dashed border-amber-400/60 orbit-spin"></div>
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 flex items-center justify-center text-amber-400 text-xl">
+              <i class="fa-brands fa-android"></i>
+            </div>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300">
+            97% ANDROID
+          </span>
+        </div>
+        <h3 class="font-orbitron font-bold text-base sm:text-lg text-white mb-1.5 group-hover:text-amber-300 transition">
+          Android APK &amp; App Development
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed mb-3">
+          Custom Android applications and branded APKs built with your own name, icon, and custom features.
+        </p>
+        <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden mb-3">
+          <div class="h-full bg-gradient-to-r from-amber-400 to-orange-500 w-[97%] animate-pulse"></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-amber-300 border border-amber-500/30">#NamedAPK</span>
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-emerald-300 border border-emerald-500/30">#AppCreator</span>
+        </div>
+      </div>
+
+      <!-- Skill 4: CapCut / Alight Motion VIP Video Editing -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden group">
+        <div class="flex items-center justify-between mb-4">
+          <div class="relative w-14 h-14 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-2xl border-2 border-dashed border-rose-400/60 orbit-spin-reverse"></div>
+            <div class="w-10 h-10 rounded-xl bg-rose-500/15 flex items-center justify-center text-rose-400 text-xl">
+              <i class="fa-solid fa-film"></i>
+            </div>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-rose-500/15 border border-rose-400/40 text-rose-300">
+            4K VFX PRO
+          </span>
+        </div>
+        <h3 class="font-orbitron font-bold text-base sm:text-lg text-white mb-1.5 group-hover:text-rose-300 transition">
+          CapCut / Alight Motion VIP Editing
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed mb-3">
+          Viral TikTok/Reels edits, 3D velocity transitions, neon shakes, and commercial promo videos.
+        </p>
+        <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden mb-3">
+          <div class="h-full bg-gradient-to-r from-rose-500 to-pink-500 w-[96%] animate-pulse"></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-rose-300 border border-rose-500/30">#CapCutPro</span>
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-amber-300 border border-amber-500/30">#AlightMotion</span>
+        </div>
+      </div>
+
+      <!-- Skill 5: Social Media Growth & Recovery Systems -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden group">
+        <div class="flex items-center justify-between mb-4">
+          <div class="relative w-14 h-14 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-2xl border-2 border-dashed border-emerald-400/60 orbit-spin"></div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center text-emerald-400 text-xl">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300">
+            INSTANT BOOST
+          </span>
+        </div>
+        <h3 class="font-orbitron font-bold text-base sm:text-lg text-white mb-1.5 group-hover:text-emerald-300 transition">
+          Social Media Growth &amp; Recovery
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed mb-3">
+          WhatsApp &amp; TikTok ban/unban appeals, real non-drop followers, and viral ForYou engines.
+        </p>
+        <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden mb-3">
+          <div class="h-full bg-gradient-to-r from-emerald-400 to-teal-400 w-[99%] animate-pulse"></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-emerald-300 border border-emerald-500/30">#BanUnban</span>
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-cyan-300 border border-cyan-500/30">#ViralBoost</span>
+        </div>
+      </div>
+
+      <!-- Skill 6: Bot & Automation Scripting -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden group">
+        <div class="flex items-center justify-between mb-4">
+          <div class="relative w-14 h-14 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-2xl border-2 border-dashed border-purple-400/60 orbit-spin-reverse"></div>
+            <div class="w-10 h-10 rounded-xl bg-purple-500/15 flex items-center justify-center text-purple-400 text-xl">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/40 text-purple-300">
+            95% AUTO-BOTS
+          </span>
+        </div>
+        <h3 class="font-orbitron font-bold text-base sm:text-lg text-white mb-1.5 group-hover:text-purple-300 transition">
+          Bot &amp; Automation Scripting
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed mb-3">
+          Python scripts, WhatsApp/Telegram auto bots, API tools, and workflow automation built to order.
+        </p>
+        <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden mb-3">
+          <div class="h-full bg-gradient-to-r from-purple-400 to-pink-500 w-[95%] animate-pulse"></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-purple-300 border border-purple-500/30">#PythonTools</span>
+          <span class="px-2 py-0.5 rounded bg-slate-900 text-cyan-300 border border-cyan-500/30">#AutoBots</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 6. ALL-IN-ONE DIGITAL SERVICES STORE ==================== -->
+  <section id="store" class="py-10 px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-6">
+      <span class="font-mono text-xs text-amber-400 tracking-widest uppercase">// 100% TRUSTED &amp; INSTANT</span>
+      <h2 class="font-orbitron font-black text-2xl sm:text-4xl text-white mt-1">
+        NAQASH TECH <span class="neon-text-secondary">VIP STORE</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-400 max-w-2xl mx-auto mt-2">
+        Select any service below to Add to Cart or Order Directly on WhatsApp with 1-Click.
+      </p>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="max-w-3xl mx-auto mb-5">
+      <div class="relative">
+        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-emerald-400"></i>
+        <input 
+          type="text" 
+          id="store-search" 
+          oninput="filterProducts()"
+          placeholder="Search Gemini Pro, Dark GPT, TikTok, Instagram, WhatsApp Unban, NADRA, APK, Ludo, 8BP..." 
+          class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-slate-900/90 border border-emerald-500/30 focus:border-cyan-400 focus:outline-none text-sm text-white placeholder-slate-500 shadow-inner"
+        />
+      </div>
+    </div>
+
+    <!-- Category Filter Tabs -->
+    <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar justify-start md:justify-center">
+      <button onclick="setCategory('all', this)" class="cat-btn active px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-gradient-to-r from-emerald-400 to-cyan-400 text-black shadow-[0_0_15px_rgba(0,255,136,0.4)] transition">
+        All Services (15)
+      </button>
+      <button onclick="setCategory('ai', this)" class="cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-red-500/50 text-red-300 hover:border-red-400 transition">
+        🔥 AI &amp; Super Deals
+      </button>
+      <button onclick="setCategory('social', this)" class="cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-emerald-400 transition">
+        TikTok &amp; Instagram
+      </button>
+      <button onclick="setCategory('recovery', this)" class="cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-emerald-400 transition">
+        WhatsApp &amp; TikTok Ban/Unban
+      </button>
+      <button onclick="setCategory('dev', this)" class="cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-emerald-400 transition">
+        Web, App, APK &amp; Tools
+      </button>
+      <button onclick="setCategory('gaming', this)" class="cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-emerald-400 transition">
+        Ludo &amp; 8 Ball Pool
+      </button>
+      <button onclick="setCategory('nadra', this)" class="cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-emerald-400 transition">
+        NADRA Services
+      </button>
+    </div>
+
+    <!-- Products Grid -->
+    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </section>
+
+  <!-- ==================== 7. EASYPAISA & NAYAPAY 1-TAP COPY PAYMENT SECTION ==================== -->
+  <section id="payment-methods" class="py-8 px-4 sm:px-6 max-w-5xl mx-auto">
+    <div class="glass-card rounded-3xl p-5 sm:p-8 border border-emerald-400/35 relative overflow-hidden">
+      <div class="text-center mb-6">
+        <span class="font-mono text-xs text-emerald-400 tracking-widest uppercase">// 1-TAP INSTANT TRANSFER</span>
+        <h2 class="font-orbitron font-black text-2xl sm:text-3xl text-white mt-1">
+          OFFICIAL <span class="neon-text-primary">PAYMENT</span> ACCOUNTS
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-400 mt-1">
+          Account number copy karke payment bhejein aur screenshot WhatsApp par share karein.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 mb-6">
+        <!-- EasyPaisa Emerald Green Card -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-emerald-950/90 via-slate-950 to-slate-950 border border-emerald-500/50 shadow-[0_0_25px_rgba(16,185,129,0.2)] flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/20 border border-emerald-400/60 flex items-center justify-center text-emerald-400 text-xl font-orbitron font-black">
+                EP
+              </div>
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-mono text-[10px] font-bold">
+                  EASYPAISA ACCOUNT
+                </span>
+                <h3 class="font-orbitron font-bold text-sm sm:text-base text-white mt-1">NAQASH TECH</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-shield-check text-emerald-400 text-lg"></i>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/95 border border-emerald-500/30">
+            <span class="font-mono font-bold text-base sm:text-lg text-emerald-300 tracking-wider select-all">033364156970</span>
+            <button onclick="copyText('033364156970', 'EasyPaisa Number Copied!')"
+                    class="px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-orbitron font-bold text-xs flex items-center gap-1.5 shadow-[0_0_12px_rgba(16,185,129,0.5)] transition">
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- NayaPay Orange-Red Card -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-orange-950/90 via-slate-950 to-slate-950 border border-orange-500/50 shadow-[0_0_25px_rgba(249,115,22,0.2)] flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-orange-500/20 border border-orange-400/60 flex items-center justify-center text-orange-400 text-xl font-orbitron font-black">
+                NP
+              </div>
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-orange-500/20 border border-orange-400/40 text-orange-300 font-mono text-[10px] font-bold">
+                  NAYAPAY ACCOUNT
+                </span>
+                <h3 class="font-orbitron font-bold text-sm sm:text-base text-white mt-1">NAQASH TECH</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-bolt text-orange-400 text-lg"></i>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/95 border border-orange-500/30">
+            <span class="font-mono font-bold text-base sm:text-lg text-orange-300 tracking-wider select-all">03141967385</span>
+            <button onclick="copyText('03141967385', 'NayaPay Number Copied!')"
+                    class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-400 hover:to-red-400 text-white font-orbitron font-bold text-xs flex items-center gap-1.5 shadow-[0_0_12px_rgba(249,115,22,0.5)] transition">
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Send Payment Screenshot CTA -->
+      <div class="text-center">
+        <a href="https://wa.me/923115414770?text=Assalam-o-Alaikum%20NAQASH%20TECH!%20Maine%20payment%20transfer%20kar%20di%20hai.%20Ye%20mera%20payment%20screenshot%20hai:"
+           target="_blank"
+           class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl btn-vip font-orbitron text-xs sm:text-sm tracking-wider">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>SEND PAYMENT SCREENSHOT ON WHATSAPP</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. OFFICIAL SOCIAL MEDIA & WHATSAPP CHANNEL CONNECT STRIP ==================== -->
+  <section id="socials" class="py-8 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center mb-6">
+      <span class="font-mono text-xs text-cyan-400 tracking-widest uppercase">// JOIN THE OFFICIAL COMMUNITY</span>
+      <h2 class="font-orbitron font-black text-2xl sm:text-3xl text-white mt-1">
+        CONNECT WITH <span class="neon-text-primary">NAQASH TECH</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- WhatsApp Channel (1,300+ Followers) -->
+      <a href="https://whatsapp.com/channel/0029Va8NAQASHTECH" target="_blank"
+         class="glass-card rounded-2xl p-4 border border-emerald-400/45 hover:border-emerald-300 flex items-center gap-3.5 group">
+        <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-emerald-400 text-2xl group-hover:scale-110 transition-transform">
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <div class="min-w-0">
+          <span class="font-mono text-[10px] text-emerald-300 font-bold block">1,300+ FOLLOWERS</span>
+          <h3 class="font-orbitron font-bold text-sm text-white truncate">WhatsApp Channel</h3>
+          <span class="font-mono text-[11px] text-slate-400">Daily Proofs &amp; Deals</span>
+        </div>
+      </a>
+
+      <!-- Instagram (@naqash_tech) -->
+      <a href="https://instagram.com/naqash_tech" target="_blank"
+         class="glass-card rounded-2xl p-4 border border-pink-500/45 hover:border-pink-400 flex items-center gap-3.5 group">
+        <div class="w-12 h-12 rounded-2xl bg-pink-500/20 border border-pink-400/50 flex items-center justify-center text-pink-400 text-2xl group-hover:scale-110 transition-transform">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="min-w-0">
+          <span class="font-mono text-[10px] text-pink-300 font-bold block">INSTAGRAM</span>
+          <h3 class="font-orbitron font-bold text-sm text-white truncate">@naqash_tech</h3>
+          <span class="font-mono text-[11px] text-slate-400">DM &amp; Portfolio</span>
+        </div>
+      </a>
+
+      <!-- TikTok (@itskashieditz333) -->
+      <a href="https://tiktok.com/@itskashieditz333" target="_blank"
+         class="glass-card rounded-2xl p-4 border border-cyan-500/45 hover:border-cyan-400 flex items-center gap-3.5 group">
+        <div class="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-400/50 flex items-center justify-center text-cyan-400 text-2xl group-hover:scale-110 transition-transform">
+          <i class="fa-brands fa-tiktok"></i>
+        </div>
+        <div class="min-w-0">
+          <span class="font-mono text-[10px] text-cyan-300 font-bold block">TIKTOK OFFICIAL</span>
+          <h3 class="font-orbitron font-bold text-sm text-white truncate">@itskashieditz333</h3>
+          <span class="font-mono text-[11px] text-slate-400">Viral Edits &amp; Tricks</span>
+        </div>
+      </a>
+
+      <!-- Telegram (@naqashtech804) -->
+      <a href="https://t.me/naqashtech804" target="_blank"
+         class="glass-card rounded-2xl p-4 border border-sky-500/45 hover:border-sky-400 flex items-center gap-3.5 group">
+        <div class="w-12 h-12 rounded-2xl bg-sky-500/20 border border-sky-400/50 flex items-center justify-center text-sky-400 text-2xl group-hover:scale-110 transition-transform">
+          <i class="fa-brands fa-telegram"></i>
+        </div>
+        <div class="min-w-0">
+          <span class="font-mono text-[10px] text-sky-300 font-bold block">TELEGRAM HUB</span>
+          <h3 class="font-orbitron font-bold text-sm text-white truncate">@naqashtech804</h3>
+          <span class="font-mono text-[11px] text-slate-400">Tools &amp; APKs Channel</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== 11. VIP QUICK FAQ ACCORDION ==================== -->
+  <section id="faq" class="py-8 px-4 sm:px-6 max-w-4xl mx-auto">
+    <div class="text-center mb-6">
+      <span class="font-mono text-xs text-amber-400 tracking-widest uppercase">// GOT QUESTIONS?</span>
+      <h2 class="font-orbitron font-black text-2xl sm:text-3xl text-white mt-1">
+        VIP QUICK <span class="neon-text-secondary">FAQ</span>
+      </h2>
+    </div>
+
+    <div class="space-y-3" id="faq-container">
+      <!-- FAQ 1 -->
+      <div class="glass-card rounded-2xl overflow-hidden border border-slate-800">
+        <button onclick="toggleFaq(this)" class="w-full p-4 text-left flex items-center justify-between gap-3">
+          <span class="font-orbitron font-bold text-xs sm:text-sm text-white">⚡ Order place karne ke baad delivery speed kitni hoti hai?</span>
+          <i class="fa-solid fa-chevron-down text-emerald-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-4 pb-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800/80 pt-3">
+          Gemini Pro 18 Months, TikTok/Instagram packages, Ludo Star aur 8 Ball Pool IDs aksar <span class="text-emerald-400 font-semibold">5 se 30 minutes</span> ke andar deliver kar di jati hain. Custom APKs aur Websites 24 se 48 ghante mein tayyar hoti hain.
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="glass-card rounded-2xl overflow-hidden border border-slate-800">
+        <button onclick="toggleFaq(this)" class="w-full p-4 text-left flex items-center justify-between gap-3">
+          <span class="font-orbitron font-bold text-xs sm:text-sm text-white">💳 EasyPaisa aur NayaPay se payment verification kaise hoti hai?</span>
+          <i class="fa-solid fa-chevron-down text-emerald-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-4 pb-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800/80 pt-3">
+          Aap hamare official EasyPaisa (<span class="font-mono text-emerald-300">033364156970</span>) ya NayaPay (<span class="font-mono text-orange-300">03141967385</span>) par payment transfer karke receipt screenshot hamare WhatsApp (<span class="font-mono text-cyan-300">03115414770</span>) par bhejein. Verification foran ho jati hai!
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="glass-card rounded-2xl overflow-hidden border border-slate-800">
+        <button onclick="toggleFaq(this)" class="w-full p-4 text-left flex items-center justify-between gap-3">
+          <span class="font-orbitron font-bold text-xs sm:text-sm text-white">📱 Kya Custom APK aur Website mein mera apna naam aur branding hogi?</span>
+          <i class="fa-solid fa-chevron-down text-emerald-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-4 pb-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800/80 pt-3">
+          Ji bilkul! Har custom APK aur website 100% aapke naam, aapke logo/DP, aur aapke apne WhatsApp/payment details ke saath tayyar ki jati hai aur live deployment bhi karke di jati hai.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="glass-card rounded-2xl overflow-hidden border border-slate-800">
+        <button onclick="toggleFaq(this)" class="w-full p-4 text-left flex items-center justify-between gap-3">
+          <span class="font-orbitron font-bold text-xs sm:text-sm text-white">🛡️ Kya 24/7 WhatsApp support aur warranty milti hai?</span>
+          <i class="fa-solid fa-chevron-down text-emerald-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-4 pb-4 text-xs sm:text-sm text-slate-300 border-t border-slate-800/80 pt-3">
+          Ji haan! NAQASH TECH ki team 24/7 WhatsApp par active rehti hai. Har digital service aur subscription par mukammal replacement aur support guarantee milti hai.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 13. DUAL-ROW INSTAGRAM-STYLE CUSTOMER REVIEWS MARQUEE ==================== -->
+  <section id="reviews" class="py-10 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+      <div>
+        <span class="font-mono text-xs text-emerald-400 tracking-widest uppercase">// VERIFIED BUYER FEEDBACK</span>
+        <h2 class="font-orbitron font-black text-2xl sm:text-3xl text-white mt-1">
+          LIVE <span class="text-amber-400">CUSTOMER</span> REVIEWS
+        </h2>
+      </div>
+      <div class="flex items-center gap-2 font-mono text-xs text-slate-400">
+        <i class="fa-brands fa-instagram text-pink-500 text-base"></i>
+        <span>4.9/5 Average Rating (1,480+ Verified Orders)</span>
+      </div>
+    </div>
+
+    <!-- Row 1 Marquee Track -->
+    <div class="reviews-marquee-container py-2 mb-3">
+      <div id="reviews-track-row1" class="reviews-track px-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+
+    <!-- Row 2 Reverse Marquee Track -->
+    <div class="reviews-marquee-container py-2">
+      <div id="reviews-track-row2" class="reviews-track-reverse px-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-slate-800/80 bg-[#040609] py-8 px-4 text-center">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex items-center justify-center gap-2.5 mb-3">
+        <img 
+          src="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg" 
+          alt="Footer Logo"
+          onerror="this.src='https://placehold.co/60x60/0b101b/00ff88?text=NT'"
+          class="w-9 h-9 object-cover rounded-full border border-emerald-400"
+        />
+        <span class="font-orbitron font-black text-lg brand-shimmer">NAQASH TECH</span>
+      </div>
+      <p class="text-xs text-slate-400 mb-3">
+        Attock Mirza (اٹک مرزا) • Official Digital Store, Custom APKs, Web/App Development &amp; Social Media Services
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4 font-mono text-xs text-slate-300 mb-4">
+        <span><i class="fa-solid fa-phone text-emerald-400 mr-1"></i> 03115414770</span>
+        <span><i class="fa-solid fa-envelope text-cyan-400 mr-1"></i> naqash78780@gmail.com</span>
+      </div>
+      <p class="font-mono text-[11px] text-slate-500">
+        &copy; 2026 NAQASH TECH VIP STORE. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== 12. 50 BUYERS LIVE AUTO-PURCHASE NOTIFICATION POPUP (EVERY 10 SECONDS) ==================== -->
+  <div id="live-purchase-toast" 
+       class="fixed bottom-20 left-3 sm:left-5 z-40 max-w-[315px] sm:max-w-sm glass-card rounded-2xl p-3.5 border border-emerald-400/65 shadow-[0_0_28px_rgba(0,255,136,0.35)] transform -translate-x-[130%] opacity-0 transition-all duration-500 pointer-events-auto">
+    <div class="flex items-start gap-3">
+      <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-cyan-400 text-black flex items-center justify-center font-orbitron font-black text-sm flex-shrink-0 shadow-md">
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-mono text-[10px] text-emerald-400 font-bold flex items-center gap-1">
+            <i class="fa-solid fa-circle-check"></i> LIVE VERIFIED ORDER
+          </span>
+          <span class="font-mono text-[10px] text-slate-400">Just now</span>
+        </div>
+        <p id="toast-buyer-text" class="text-xs sm:text-sm font-semibold text-white mt-0.5 leading-snug">
+          Ahmed ne abhi Gemini Pro 18 Months Super Deal buy kiya!
+        </p>
+        <p id="toast-buyer-city" class="font-mono text-[10px] text-cyan-300 mt-0.5">
+          Attock, Pakistan • Paid via EasyPaisa
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 9. INTERACTIVE CART DRAWER WITH PROMO CODES (NAQASH10 & VIP20) ==================== -->
+  <div id="cart-overlay" onclick="toggleCartDrawer()" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-[#070b14] border-l border-emerald-500/35 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-4 border-b border-slate-800 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-cart-shopping text-emerald-400"></i>
+        <h3 class="font-orbitron font-bold text-base text-white">YOUR VIP CART</h3>
+      </div>
+      <button onclick="toggleCartDrawer()" class="w-9 h-9 rounded-xl bg-slate-900 text-slate-400 hover:text-white flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Cart Items List -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-4 space-y-3">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Checkout Form & WhatsApp Order Button -->
+    <div class="p-4 border-t border-slate-800 bg-slate-950/95 space-y-2.5">
+      <!-- Quick-Copy Payment Box inside Cart -->
+      <div class="p-2.5 rounded-xl bg-slate-900/95 border border-emerald-500/30 space-y-1">
+        <span class="block font-mono text-[10px] text-amber-300 uppercase">Quick Payment Copy:</span>
+        <div class="flex items-center justify-between text-xs font-mono">
+          <span class="text-emerald-300">EasyPaisa: <b>033364156970</b></span>
+          <button onclick="copyText('033364156970', 'EasyPaisa Copied!')" class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30 text-[10px]">
+            Copy
+          </button>
+        </div>
+        <div class="flex items-center justify-between text-xs font-mono">
+          <span class="text-orange-300">NayaPay: <b>03141967385</b></span>
+          <button onclick="copyText('03141967385', 'NayaPay Copied!')" class="px-2 py-0.5 rounded bg-orange-500/20 text-orange-300 hover:bg-orange-500/30 text-[10px]">
+            Copy
+          </button>
+        </div>
+      </div>
+
+      <!-- Promo Code Input (NAQASH10 & VIP20) -->
+      <div>
+        <div class="flex items-center gap-2">
+          <input type="text" id="promo-code-input" placeholder="Promo Code (NAQASH10 or VIP20)"
+                 class="flex-1 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:border-amber-400 focus:outline-none font-mono text-xs text-white uppercase" />
+          <button onclick="applyPromoCode()"
+                  class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-black font-orbitron font-bold text-xs transition">
+            Apply
+          </button>
+        </div>
+        <p id="promo-feedback" class="font-mono text-[10px] text-emerald-400 mt-1 hidden"></p>
+      </div>
+
+      <!-- Subtotal, Discount & Final Total -->
+      <div class="space-y-1 pt-1 border-t border-slate-800/80 font-mono text-xs">
+        <div class="flex items-center justify-between text-slate-400">
+          <span>SUBTOTAL:</span>
+          <span id="cart-subtotal-price">Rs. 0</span>
+        </div>
+        <div id="cart-discount-row" class="hidden flex items-center justify-between text-amber-400">
+          <span id="cart-discount-label">DISCOUNT:</span>
+          <span id="cart-discount-amount">- Rs. 0</span>
+        </div>
+        <div class="flex items-center justify-between font-orbitron pt-1">
+          <span class="text-xs text-white">FINAL TOTAL:</span>
+          <span id="cart-total-price" class="text-lg font-black text-emerald-400">Rs. 0</span>
+        </div>
+      </div>
+
+      <input type="text" id="customer-name-input" placeholder="Apna Naam Likhein (e.g., Ali Raza)"
+             class="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none text-xs text-white" />
+      <input type="text" id="customer-link-input" placeholder="Username / Link / Number (Optional)"
+             class="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 focus:border-cyan-400 focus:outline-none text-xs text-white" />
+
+      <button onclick="checkoutViaWhatsApp()" class="w-full py-3 rounded-xl btn-vip font-orbitron text-xs tracking-wider flex items-center justify-center gap-2">
+        <i class="fa-brands fa-whatsapp text-lg"></i> CONFIRM ORDER ON WHATSAPP
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==================== 10. CUSTOM PROJECT / SPECIAL ORDER MODAL ==================== -->
+  <div id="custom-order-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-card rounded-3xl w-full max-w-md p-6 border border-amber-400/50 relative shadow-2xl">
+      <button onclick="closeCustomOrderModal()" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-slate-900 text-slate-400 hover:text-white flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="mb-4">
+        <span class="font-mono text-[10px] text-amber-400 uppercase tracking-widest">// BESPOKE DEVELOPMENT</span>
+        <h3 class="font-orbitron font-black text-xl text-white mt-0.5">REQUEST CUSTOM PROJECT</h3>
+        <p class="text-xs text-slate-400 mt-1">Apni requirement aur budget likhein, seedha WhatsApp par details bhejein.</p>
+      </div>
+
+      <div class="space-y-3">
+        <div>
+          <label class="block font-mono text-[11px] text-emerald-400 mb-1">YOUR NAME *</label>
+          <input type="text" id="custom-proj-name" placeholder="e.g., Hamza Khan"
+                 class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none text-xs text-white" />
+        </div>
+
+        <div>
+          <label class="block font-mono text-[11px] text-cyan-400 mb-1">SERVICE CATEGORY</label>
+          <select id="custom-proj-category"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-cyan-400 focus:outline-none text-xs text-white">
+            <option value="Custom Named Android APK">Custom Named Android APK</option>
+            <option value="Custom Website / Admin Panel">Custom Website / Admin Panel</option>
+            <option value="Python / Automation Bot Tool">Python / Automation Bot Tool</option>
+            <option value="VIP Video Editing / VFX">VIP Video Editing / VFX</option>
+            <option value="WhatsApp / TikTok Recovery">WhatsApp / TikTok Recovery</option>
+            <option value="Other Special Request">Other Special Request</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-mono text-[11px] text-amber-400 mb-1">ESTIMATED BUDGET (PKR)</label>
+          <input type="text" id="custom-proj-budget" placeholder="e.g., Rs. 3,000 - 5,000"
+                 class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-amber-400 focus:outline-none text-xs text-white" />
+        </div>
+
+        <div>
+          <label class="block font-mono text-[11px] text-slate-300 mb-1">PROJECT DETAILS *</label>
+          <textarea id="custom-proj-details" rows="3" placeholder="Apne project ya custom tool ki mukammal detail yahan likhein..."
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none text-xs text-white"></textarea>
+        </div>
+
+        <button onclick="submitCustomOrder()" class="w-full py-3.5 rounded-xl btn-vip font-orbitron text-xs tracking-wider flex items-center justify-center gap-2 mt-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i> SEND CUSTOM ORDER ON WHATSAPP
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PWA INSTALL FALLBACK MODAL ==================== -->
+  <div id="pwa-fallback-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-card rounded-3xl w-full max-w-sm p-6 border border-emerald-400/50 text-center relative">
+      <button onclick="document.getElementById('pwa-fallback-modal').classList.add('hidden')" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-slate-900 text-slate-400 hover:text-white flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-emerald-500/20 border border-emerald-400 flex items-center justify-center text-emerald-400 text-2xl mb-3">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+      </div>
+      <h3 class="font-orbitron font-bold text-base text-white mb-2">INSTALL NAQASH TECH APP</h3>
+      <p class="text-xs text-slate-300 leading-relaxed mb-4">
+        Apne browser ke top-right <span class="text-emerald-400 font-bold">Menu (⋮)</span> ya <span class="text-cyan-400 font-bold">Share</span> icon par click karein aur <span class="text-amber-300 font-bold">"Add to Home Screen"</span> select karke NAQASH TECH ko real app ki tarah install karein!
+      </p>
+      <button onclick="document.getElementById('pwa-fallback-modal').classList.add('hidden')" class="w-full py-2.5 rounded-xl btn-vip font-orbitron text-xs">
+        GOT IT!
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== SYSTEM NOTIFICATION BAR ==================== -->
+  <div id="mini-alert" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-emerald-500 text-black font-orbitron font-bold text-xs shadow-[0_0_20px_#00ff88] opacity-0 pointer-events-none transition-opacity duration-300 whitespace-nowrap">
+    Added to Cart!
+  </div>
+
+  <!-- ==================== BOTTOM FLOATING VIP NAVIGATION BAR ==================== -->
+  <nav class="fixed bottom-2.5 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-lg rounded-2xl bg-[#090e1a]/90 backdrop-blur-xl border border-emerald-500/35 px-2 py-2 shadow-[0_10px_30px_rgba(0,0,0,0.85)]">
+    <div class="grid grid-cols-5 items-center text-center">
+      <a href="#home" class="flex flex-col items-center gap-1 py-1 text-emerald-400 hover:text-white transition">
+        <i class="fa-solid fa-house text-base"></i>
+        <span class="font-mono text-[10px]">Home</span>
+      </a>
+      <a href="#skills" class="flex flex-col items-center gap-1 py-1 text-slate-300 hover:text-cyan-400 transition">
+        <i class="fa-solid fa-microchip text-base"></i>
+        <span class="font-mono text-[10px]">Skills</span>
+      </a>
+      <a href="#store" class="flex flex-col items-center gap-1 py-1 text-amber-400 hover:text-white transition">
+        <div class="w-9 h-9 -mt-5 rounded-xl bg-gradient-to-tr from-emerald-400 to-cyan-400 text-black flex items-center justify-center shadow-[0_0_15px_rgba(0,255,136,0.6)]">
+          <i class="fa-solid fa-store text-sm"></i>
+        </div>
+        <span class="font-mono text-[10px] font-bold text-emerald-300">Store</span>
+      </a>
+      <a href="#reviews" class="flex flex-col items-center gap-1 py-1 text-slate-300 hover:text-amber-400 transition">
+        <i class="fa-solid fa-star text-base"></i>
+        <span class="font-mono text-[10px]">Reviews</span>
+      </a>
+      <a href="https://wa.me/923115414770?text=Assalam-o-Alaikum%20NAQASH%20TECH!" target="_blank" class="flex flex-col items-center gap-1 py-1 text-emerald-400 hover:text-white transition">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span class="font-mono text-[10px]">Chat</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // 1. DYNAMIC PWA MANIFEST & INSTALL PROMPT HANDLER
+    let deferredInstallPrompt = null;
+
+    (function setupDynamicPWA() {
+      const manifestData = {
+        name: "NAQASH TECH VIP Store",
+        short_name: "NAQASH TECH",
+        start_url: ".",
+        display: "standalone",
+        background_color: "#05070a",
+        theme_color: "#00ff88",
+        description: "Official NAQASH TECH Digital Store, Custom APKs, Web Development & VIP Services",
+        icons: [
+          {
+            src: "https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg",
+            sizes: "512x512",
+            type: "image/jpeg"
+          }
+        ]
+      };
+      const blob = new Blob([JSON.stringify(manifestData)], { type: "application/json" });
+      const manifestURL = URL.createObjectURL(blob);
+      const manifestEl = document.getElementById("pwa-manifest");
+      if (manifestEl) manifestEl.setAttribute("href", manifestURL);
+    })();
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    async function triggerPWAInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const { outcome } = await deferredInstallPrompt.userChoice;
+        if (outcome === "accepted") {
+          showMiniAlert("Installing NAQASH TECH App...");
+        }
+        deferredInstallPrompt = null;
+      } else {
+        document.getElementById("pwa-fallback-modal").classList.remove("hidden");
+      }
+    }
+
+    // 2. TYPEWRITER ROLES BELOW MAIN HERO DP
+    const roles = [
+      "I AM A HACKER",
+      "I AM A VIDEO DEVELOPER",
+      "I AM A WEB & APP CREATOR",
+      "I AM NAQASH TECH"
+    ];
+    let roleIdx = 0;
+    let charIdx = 0;
+    let isDeleting = false;
+    const roleEl = document.getElementById("typewriter-role");
+
+    function typeRoleLoop() {
+      const currentText = roles[roleIdx];
+      if (!isDeleting) {
+        roleEl.textContent = currentText.substring(0, charIdx + 1);
+        charIdx++;
+        if (charIdx === currentText.length) {
+          isDeleting = true;
+          setTimeout(typeRoleLoop, 1800);
+          return;
+        }
+      } else {
+        roleEl.textContent = currentText.substring(0, charIdx - 1);
+        charIdx--;
+        if (charIdx === 0) {
+          isDeleting = false;
+          roleIdx = (roleIdx + 1) % roles.length;
+        }
+      }
+      setTimeout(typeRoleLoop, isDeleting ? 45 : 85);
+    }
+
+    // 3. ALL-IN-ONE DIGITAL SERVICES STORE CATALOG (15 COMPLETE SERVICES)
+    const storeProducts = [
+      {
+        id: 1,
+        category: "ai",
+        isSuperDeal: true,
+        badge: "🔥 SUPER DEAL OFFER 🔥",
+        badgeColor: "super-deal-badge border-red-400",
+        icon: "fa-solid fa-gem",
+        iconColor: "text-red-400 animate-pulse",
+        title: "GEMINI PRO FOR 18 MONTHS",
+        desc: "18 Months full VIP access to Gemini Pro AI with ultra-fast responses, coding & advanced tools!",
+        price: 1599,
+        unit: "18 Months Super Deal"
+      },
+      {
+        id: 2,
+        category: "ai",
+        badge: "VIP AI ACCESS",
+        badgeColor: "bg-purple-500/20 text-purple-300 border-purple-400/40",
+        icon: "fa-solid fa-brain",
+        iconColor: "text-purple-400",
+        title: "Access of Dark GPT",
+        desc: "Unrestricted VIP Dark GPT access for advanced cyber research, scripts, and private automation.",
+        price: 5000,
+        unit: "Full VIP Access"
+      },
+      {
+        id: 3,
+        category: "dev",
+        badge: "STARTER WEB",
+        badgeColor: "bg-cyan-500/20 text-cyan-300 border-cyan-400/40",
+        icon: "fa-solid fa-laptop-code",
+        iconColor: "text-cyan-400",
+        title: "Simple Website Development",
+        desc: "Clean, fast aur mobile-responsive portfolio ya business website modern design ke saath.",
+        price: 2500,
+        unit: "Complete Website"
+      },
+      {
+        id: 4,
+        category: "dev",
+        badge: "ADMIN CONTROL",
+        badgeColor: "bg-amber-500/20 text-amber-300 border-amber-400/40",
+        icon: "fa-solid fa-gauge-high",
+        iconColor: "text-amber-400",
+        title: "Admin Panel Website Development",
+        desc: "Full control Admin Panel website jahan se aap khud products, orders, aur users manage kar saken.",
+        price: 5000,
+        unit: "Full Web + Admin"
+      },
+      {
+        id: 5,
+        category: "social",
+        badge: "HOT DEAL",
+        badgeColor: "bg-rose-500/20 text-rose-300 border-rose-400/40",
+        icon: "fa-brands fa-tiktok",
+        iconColor: "text-cyan-400",
+        title: "TikTok Likes, Views & Followers (Real & Fast)",
+        desc: "Non-drop real TikTok followers, viral ForYou views, and instant heart likes packages.",
+        price: 850,
+        unit: "Starting Pack"
+      },
+      {
+        id: 6,
+        category: "social",
+        badge: "INSTANT",
+        badgeColor: "bg-pink-500/20 text-pink-300 border-pink-400/40",
+        icon: "fa-brands fa-instagram",
+        iconColor: "text-pink-400",
+        title: "Instagram Likes, Views & Followers",
+        desc: "High-quality active Instagram followers, reel boost views, and story engagement.",
+        price: 950,
+        unit: "Starting Pack"
+      },
+      {
+        id: 7,
+        category: "nadra",
+        badge: "VERIFIED",
+        badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-400/40",
+        icon: "fa-solid fa-id-card",
+        iconColor: "text-emerald-400",
+        title: "NADRA Verification & Digital Services",
+        desc: "CNIC family tree check, SIM ownership verification, aur official digital documentation guidance.",
+        price: 1200,
+        unit: "Per Query"
+      },
+      {
+        id: 8,
+        category: "dev",
+        badge: "AUTOMATION",
+        badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-400/40",
+        icon: "fa-solid fa-terminal",
+        iconColor: "text-emerald-400",
+        title: "Custom Tool Creator (Python / Web Tools)",
+        desc: "Python scripts, WhatsApp/Telegram auto bots, aur custom digital tools aapki requirement ke mutabiq.",
+        price: 4000,
+        unit: "Custom Tool"
+      },
+      {
+        id: 9,
+        category: "dev",
+        badge: "PRO DEV",
+        badgeColor: "bg-cyan-500/20 text-cyan-300 border-cyan-400/40",
+        icon: "fa-solid fa-globe",
+        iconColor: "text-cyan-400",
+        title: "Custom Website Creator",
+        desc: "Cyberpunk VIP store, business website, ya SMM panel complete domain aur hosting setup ke saath.",
+        price: 6500,
+        unit: "Complete Site"
+      },
+      {
+        id: 10,
+        category: "dev",
+        badge: "MOBILE APP",
+        badgeColor: "bg-purple-500/20 text-purple-300 border-purple-400/40",
+        icon: "fa-solid fa-mobile-screen-button",
+        iconColor: "text-purple-400",
+        title: "Custom Android App Creator",
+        desc: "Modern UI/UX Android apps web-view, e-commerce, ya custom utility dashboards ke liye.",
+        price: 8000,
+        unit: "Full App"
+      },
+      {
+        id: 11,
+        category: "recovery",
+        badge: "VIP SERVICE",
+        badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-400/40",
+        icon: "fa-brands fa-whatsapp",
+        iconColor: "text-emerald-400",
+        title: "WhatsApp Ban & Unban Service",
+        desc: "Permanent ya temporary banned WhatsApp numbers ko recover/unban karwayein ya security lagwayein.",
+        price: 2500,
+        unit: "Per Case"
+      },
+      {
+        id: 12,
+        category: "recovery",
+        badge: "FAST APPEAL",
+        badgeColor: "bg-amber-500/20 text-amber-300 border-amber-400/40",
+        icon: "fa-solid fa-shield-halved",
+        iconColor: "text-amber-400",
+        title: "TikTok Account Ban & Unban Service",
+        desc: "Suspended, permanently banned ya hacked TikTok accounts ki professional recovery aur protection.",
+        price: 3000,
+        unit: "Per Account"
+      },
+      {
+        id: 13,
+        category: "dev",
+        badge: "CUSTOM NAME",
+        badgeColor: "bg-amber-500/20 text-amber-300 border-amber-400/40",
+        icon: "fa-brands fa-android",
+        iconColor: "text-emerald-400",
+        title: "Custom Named APK Builder (Apne Naam Ka APK)",
+        desc: "Apni photo, apna naam aur custom features ke saath VIP Android APK tayyar karwayein.",
+        price: 3500,
+        unit: "Full Build"
+      },
+      {
+        id: 14,
+        category: "gaming",
+        badge: "TOP SELLER",
+        badgeColor: "bg-amber-500/20 text-amber-300 border-amber-400/40",
+        icon: "fa-solid fa-dice",
+        iconColor: "text-amber-400",
+        title: "Ludo Star Accounts, Coins & Club IDs",
+        desc: "High-level Ludo Star IDs, Billions of Coins, Gems, aur Club IDs instant transfer ke saath.",
+        price: 1500,
+        unit: "VIP Pack"
+      },
+      {
+        id: 15,
+        category: "gaming",
+        badge: "LEGENDARY",
+        badgeColor: "bg-cyan-500/20 text-cyan-300 border-cyan-400/40",
+        icon: "fa-solid fa-circle-dot",
+        iconColor: "text-cyan-400",
+        title: "8 Ball Pool Accounts, Cash & Cues",
+        desc: "Maxed Legendary Cues wale 8BP accounts, billions of coins, cash aur Pool Pass deals.",
+        price: 1800,
+        unit: "VIP Pack"
+      }
+    ];
+
+    let activeCategory = "all";
+    let cart = [];
+    let appliedPromo = null; // { code: 'NAQASH10', discountPercent: 10 }
+
+    function renderProducts() {
+      const grid = document.getElementById("products-grid");
+      const searchVal = document.getElementById("store-search").value.toLowerCase().trim();
+
+      const filtered = storeProducts.filter(item => {
+        const matchesCat = activeCategory === "all" || item.category === activeCategory;
+        const matchesSearch = item.title.toLowerCase().includes(searchVal) || item.desc.toLowerCase().includes(searchVal);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-12 glass-card rounded-3xl">
+            <i class="fa-solid fa-satellite-dish text-3xl text-cyan-400 mb-2"></i>
+            <p class="font-orbitron text-sm text-white">No matching service found!</p>
+            <p class="text-xs text-slate-400 mt-1">Custom Project button par click karke apna special order bhejein.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="glass-card ${item.isSuperDeal ? 'super-deal-card' : ''} rounded-3xl p-5 flex flex-col justify-between relative group">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-12 h-12 rounded-2xl ${item.isSuperDeal ? 'bg-red-950/90 border border-red-500/60' : 'bg-slate-950/90 border border-slate-800'} flex items-center justify-center text-2xl ${item.iconColor} group-hover:scale-110 transition-transform">
+                <i class="${item.icon}"></i>
+              </div>
+              <span class="font-mono text-[10px] font-bold px-2.5 py-1 rounded-full border ${item.badgeColor}">
+                ${item.badge}
+              </span>
+            </div>
+
+            <h3 class="font-orbitron font-bold text-base ${item.isSuperDeal ? 'text-red-200 group-hover:text-amber-300' : 'text-white group-hover:text-emerald-300'} mb-2 leading-snug transition">
+              ${item.title}
+            </h3>
+            <p class="text-xs ${item.isSuperDeal ? 'text-red-100/85' : 'text-slate-400'} leading-relaxed mb-4">
+              ${item.desc}
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-baseline justify-between py-2.5 px-3 rounded-xl ${item.isSuperDeal ? 'bg-red-950/75 border border-red-500/40' : 'bg-slate-950/80 border border-slate-800/90'} mb-3">
+              <div>
+                <span class="font-mono text-[10px] ${item.isSuperDeal ? 'text-red-300' : 'text-slate-400'} block">${item.unit}</span>
+                <span class="font-orbitron font-black text-lg ${item.isSuperDeal ? 'text-amber-300 drop-shadow-[0_0_8px_rgba(255,30,66,0.9)]' : 'text-emerald-400'}">Rs. ${item.price.toLocaleString()}</span>
+              </div>
+              <span class="font-mono text-[10px] ${item.isSuperDeal ? 'text-red-300 animate-pulse' : 'text-cyan-300'} flex items-center gap-1">
+                <i class="fa-solid ${item.isSuperDeal ? 'fa-fire' : 'fa-bolt'}"></i> ${item.isSuperDeal ? 'Limited' : 'Fast'}
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="addToCart(${item.id})"
+                      class="py-2.5 px-3 rounded-xl ${item.isSuperDeal ? 'bg-red-950/90 hover:bg-red-900 border border-red-400/60 text-red-200' : 'bg-slate-900 hover:bg-slate-800 border border-cyan-500/40 text-cyan-300'} font-orbitron text-[11px] font-bold flex items-center justify-center gap-1.5 transition">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+              <a href="https://wa.me/923115414770?text=${encodeURIComponent('Assalam-o-Alaikum NAQASH TECH! Mujhe ye service buy karni hai:\n\n*Service:* ' + item.title + '\n*Price:* Rs. ' + item.price.toLocaleString())}"
+                 target="_blank"
+                 class="py-2.5 px-3 rounded-xl ${item.isSuperDeal ? 'btn-super-deal' : 'btn-vip'} font-orbitron text-[11px] flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Order on WA
+              </a>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function setCategory(cat, btnEl) {
+      activeCategory = cat;
+      document.querySelectorAll(".cat-btn").forEach(btn => {
+        btn.className = "cat-btn px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-slate-900/90 border border-slate-700 text-slate-300 hover:border-emerald-400 transition";
+      });
+      btnEl.className = "cat-btn active px-4 py-2 rounded-xl font-orbitron text-xs font-bold whitespace-nowrap bg-gradient-to-r from-emerald-400 to-cyan-400 text-black shadow-[0_0_15px_rgba(0,255,136,0.4)] transition";
+      renderProducts();
+    }
+
+    function filterProducts() {
+      renderProducts();
+    }
+
+    function focusGeminiOffer() {
+      activeCategory = "all";
+      const searchInput = document.getElementById("store-search");
+      if (searchInput) searchInput.value = "";
+      renderProducts();
+    }
+
+    // 4. CART MANAGEMENT WITH QUANTITY CONTROLS & PROMO CODES (NAQASH10 & VIP20)
+    function addToCart(id) {
+      const product = storeProducts.find(p => p.id === id);
+      if (!product) return;
+
+      const existing = cart.find(c => c.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      updateCartUI();
+      showMiniAlert(`Added: ${product.title.substring(0, 22)}...`);
+    }
+
+    function changeCartQty(id, delta) {
+      const item = cart.find(c => c.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(c => c.id !== id);
+      }
+      updateCartUI();
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(item => item.id !== id);
+      updateCartUI();
+    }
+
+    function applyPromoCode() {
+      const inputEl = document.getElementById("promo-code-input");
+      const feedbackEl = document.getElementById("promo-feedback");
+      const code = inputEl.value.trim().toUpperCase();
+
+      if (code === "NAQASH10") {
+        appliedPromo = { code: "NAQASH10", discountPercent: 10 };
+        feedbackEl.textContent = "✅ Promo NAQASH10 Applied! (10% VIP Discount)";
+        feedbackEl.className = "font-mono text-[10px] text-emerald-400 mt-1 block";
+        showMiniAlert("10% Discount Applied!");
+      } else if (code === "VIP20") {
+        appliedPromo = { code: "VIP20", discountPercent: 20 };
+        feedbackEl.textContent = "🔥 Promo VIP20 Applied! (20% Super VIP Discount)";
+        feedbackEl.className = "font-mono text-[10px] text-amber-400 mt-1 block";
+        showMiniAlert("20% VIP Discount Applied!");
+      } else {
+        appliedPromo = null;
+        feedbackEl.textContent = "❌ Invalid Code! Try NAQASH10 or VIP20";
+        feedbackEl.className = "font-mono text-[10px] text-rose-400 mt-1 block";
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      let discountAmount = 0;
+      if (appliedPromo && subtotal > 0) {
+        discountAmount = Math.round((subtotal * appliedPromo.discountPercent) / 100);
+      }
+      const finalTotal = Math.max(0, subtotal - discountAmount);
+
+      document.getElementById("cart-badge").textContent = totalCount;
+      document.getElementById("cart-subtotal-price").textContent = `Rs. ${subtotal.toLocaleString()}`;
+      document.getElementById("cart-total-price").textContent = `Rs. ${finalTotal.toLocaleString()}`;
+
+      const discountRow = document.getElementById("cart-discount-row");
+      if (discountAmount > 0 && appliedPromo) {
+        discountRow.classList.remove("hidden");
+        document.getElementById("cart-discount-label").textContent = `DISCOUNT (${appliedPromo.code} -${appliedPromo.discountPercent}%):`;
+        document.getElementById("cart-discount-amount").textContent = `- Rs. ${discountAmount.toLocaleString()}`;
+      } else {
+        discountRow.classList.add("hidden");
+      }
+
+      const container = document.getElementById("cart-items-container");
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-14">
+            <i class="fa-solid fa-box-open text-4xl text-slate-600 mb-3"></i>
+            <p class="font-orbitron text-sm text-slate-400">Aapki cart abhi khali hai</p>
+            <p class="text-xs text-slate-500 mt-1">Store se koi bhi VIP service add karein.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="p-3 rounded-2xl bg-slate-900/90 border border-slate-800 flex items-center justify-between gap-2.5">
+          <div class="min-w-0 flex-1">
+            <h4 class="font-semibold text-xs text-white truncate">${item.title}</h4>
+            <p class="font-mono text-xs text-emerald-400 mt-0.5">Rs. ${(item.price * item.qty).toLocaleString()}</p>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button onclick="changeCartQty(${item.id}, -1)" class="w-6 h-6 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-mono text-xs flex items-center justify-center">-</button>
+            <span class="font-mono text-xs text-white w-5 text-center">${item.qty}</span>
+            <button onclick="changeCartQty(${item.id}, 1)" class="w-6 h-6 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-mono text-xs flex items-center justify-center">+</button>
+            <button onclick="removeFromCart(${item.id})" class="ml-1 p-1.5 rounded-lg bg-rose-500/15 text-rose-400 hover:bg-rose-500/30 text-xs">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleCartDrawer() {
+      const drawer = document.getElementById("cart-drawer");
+      const overlay = document.getElementById("cart-overlay");
+      const isClosed = drawer.classList.contains("translate-x-full");
+
+      if (isClosed) {
+        drawer.classList.remove("translate-x-full");
+        overlay.classList.remove("hidden");
+      } else {
+        drawer.classList.add("translate-x-full");
+        overlay.classList.add("hidden");
+      }
+    }
+
+    function checkoutViaWhatsApp() {
+      if (cart.length === 0) {
+        showMiniAlert("Pehle cart mein service add karein!");
+        return;
+      }
+      const customerName = document.getElementById("customer-name-input").value.trim() || "VIP Customer";
+      const customerLink = document.getElementById("customer-link-input").value.trim() || "Not Provided";
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      let discountAmount = 0;
+      let promoLine = "";
+
+      if (appliedPromo) {
+        discountAmount = Math.round((subtotal * appliedPromo.discountPercent) / 100);
+        promoLine = `\n*Promo Code:* ${appliedPromo.code} (-${appliedPromo.discountPercent}% = -Rs. ${discountAmount.toLocaleString()})`;
+      }
+      const finalTotal = Math.max(0, subtotal - discountAmount);
+
+      let orderLines = cart.map((item, idx) => `${idx + 1}. ${item.title} (x${item.qty}) - Rs. ${(item.price * item.qty).toLocaleString()}`).join("\n");
+
+      const message = `Assalam-o-Alaikum *NAQASH TECH*! 🔥\nMujhe ye VIP Order place karna hai:\n\n*Customer Name:* ${customerName}\n*Details/Link:* ${customerLink}\n\n*Selected Services:*\n${orderLines}\n\n*Subtotal:* Rs. ${subtotal.toLocaleString()}${promoLine}\n*Final Payable Bill:* Rs. ${finalTotal.toLocaleString()}\n\nMain EasyPaisa (033364156970) / NayaPay (03141967385) par payment bhej raha hoon.`;
+
+      window.open(`https://wa.me/923115414770?text=${encodeURIComponent(message)}`, "_blank");
+    }
+
+    // 5. CUSTOM PROJECT / SPECIAL ORDER MODAL
+    function openCustomOrderModal() {
+      document.getElementById("custom-order-modal").classList.remove("hidden");
+    }
+
+    function closeCustomOrderModal() {
+      document.getElementById("custom-order-modal").classList.add("hidden");
+    }
+
+    function submitCustomOrder() {
+      const name = document.getElementById("custom-proj-name").value.trim();
+      const category = document.getElementById("custom-proj-category").value;
+      const budget = document.getElementById("custom-proj-budget").value.trim() || "Flexible";
+      const details = document.getElementById("custom-proj-details").value.trim();
+
+      if (!name || !details) {
+        showMiniAlert("Apna naam aur project details likhein!");
+        return;
+      }
+
+      const msg = `Assalam-o-Alaikum *NAQASH TECH*! ⚡\nMujhe ek *Custom Project / Special Order* karwana hai:\n\n*Client Name:* ${name}\n*Category:* ${category}\n*Estimated Budget:* ${budget}\n*Project Details:* ${details}`;
+      window.open(`https://wa.me/923115414770?text=${encodeURIComponent(msg)}`, "_blank");
+      closeCustomOrderModal();
+    }
+
+    // 6. FAQ ACCORDION TOGGLE
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const icon = btn.querySelector("i");
+      answer.classList.toggle("hidden");
+      icon.classList.toggle("rotate-180");
+    }
+
+    // 7. THREE-DOT MENU & THEME SWITCHER
+    function toggleThreeDotMenu() {
+      const menu = document.getElementById("three-dot-menu");
+      menu.classList.toggle("hidden");
+    }
+
+    function closeThreeDotMenu() {
+      document.getElementById("three-dot-menu").classList.add("hidden");
+    }
+
+    function setThemeAccent(mode) {
+      const root = document.documentElement;
+      if (mode === "gold") {
+        root.style.setProperty("--primary-accent", "#ffd700");
+        root.style.setProperty("--secondary-accent", "#ff6b00");
+        root.style.setProperty("--primary-rgb", "255, 215, 0");
+        root.style.setProperty("--secondary-rgb", "255, 107, 0");
+        showMiniAlert("Royal Gold Theme Activated!");
+      } else {
+        root.style.setProperty("--primary-accent", "#00ff88");
+        root.style.setProperty("--secondary-accent", "#00f3ff");
+        root.style.setProperty("--primary-rgb", "0, 255, 136");
+        root.style.setProperty("--secondary-rgb", "0, 243, 255");
+        showMiniAlert("Cyber Green Theme Activated!");
+      }
+      closeThreeDotMenu();
+    }
+
+    document.addEventListener("click", (e) => {
+      const menu = document.getElementById("three-dot-menu");
+      const btn = document.getElementById("three-dot-btn");
+      if (menu && btn && !menu.contains(e.target) && !btn.contains(e.target)) {
+        menu.classList.add("hidden");
+      }
+    });
+
+    // 8. 50 BUYERS LIVE AUTO-PURCHASE NOTIFICATION POPUP (EVERY 10 SECONDS)
+    const fiftyCustomers = [
+      "Ahmed", "Bilal", "Usman", "Hamza", "Zain",
+      "Ayesha", "Fatima", "Hassan", "Tariq", "Kamran",
+      "Ali Raza", "Daniyal", "Fahad", "Salman", "Hussain",
+      "Saad", "Talha", "Umair", "Arslan", "Waqas",
+      "Adeel", "Kashif", "Junaid", "Rizwan", "Imran",
+      "Adnan", "Noman", "Yasir", "Farhan", "Zeeshan",
+      "Asad", "Haris", "Muneeb", "Shahzaib", "Taimoor",
+      "Huzaifa", "Ahsan", "Rehan", "Mubashir", "Owais",
+      "Shoaib", "Majid", "Nasir", "Sajid", "Irfan",
+      "Naveed", "Sohail", "Babar", "Fawad", "Waleed"
+    ];
+
+    const purchaseActions = [
+      "ne abhi Gemini Pro 18 Months Super Deal buy kiya!",
+      "ne Ludo Star VIP ID buy ki!",
+      "ne 10K TikTok Real Followers order kiye hain!",
+      "ne WhatsApp Unban Service buy ki hai!",
+      "ne Apne Naam Ka Custom APK banwaya hai!",
+      "ne 8 Ball Pool Legendary ID buy ki hai!",
+      "ne Access of Dark GPT (Rs. 5,000) buy kiya hai!",
+      "ne Admin Panel Website order ki hai!",
+      "ne Simple Website (Rs. 2,500) order ki hai!",
+      "ne Instagram Real Followers pack liya hai!",
+      "ne TikTok Account Unban service li hai!",
+      "ne NADRA Verification service use ki hai!",
+      "ne Custom Python Tool order kiya hai!"
+    ];
+
+    const cities = [
+      "Attock", "Lahore", "Karachi", "Islamabad", "Rawalpindi",
+      "Faisalabad", "Multan", "Peshawar", "Sialkot", "Gujranwala"
+    ];
+
+    const paymentMethodsList = ["Paid via EasyPaisa", "Paid via NayaPay"];
+    let customerPointer = 0;
+
+    function triggerLivePurchasePopup() {
+      const toast = document.getElementById("live-purchase-toast");
+      const buyerText = document.getElementById("toast-buyer-text");
+      const buyerCity = document.getElementById("toast-buyer-city");
+
+      const name = fiftyCustomers[customerPointer % fiftyCustomers.length];
+      const action = purchaseActions[Math.floor(Math.random() * purchaseActions.length)];
+      const city = cities[Math.floor(Math.random() * cities.length)];
+      const payMethod = paymentMethodsList[customerPointer % paymentMethodsList.length];
+
+      buyerText.textContent = `${name} ${action}`;
+      buyerCity.textContent = `${city}, Pakistan • ${payMethod}`;
+
+      customerPointer++;
+
+      toast.classList.add("toast-enter");
+
+      setTimeout(() => {
+        toast.classList.remove("toast-enter");
+      }, 5500);
+    }
+
+    // 9. DUAL-ROW INSTAGRAM-STYLE CUSTOMER REVIEWS MARQUEE
+    const reviewsRow1 = [
+      {
+        name: "hamza_attock_01",
+        rating: 5,
+        tag: "Gemini Pro 18M",
+        text: "Rs. 1599 mein 18 months wala Gemini Pro Super Deal liya, 5 minute mein activate ho gaya! Best price in Pakistan."
+      },
+      {
+        name: "zain_gaming_yt",
+        rating: 5,
+        tag: "Ludo Star VIP ID",
+        text: "Ludo Star ki 5 Billion coins wali VIP ID li hai, instant login mil gaya. Best trusted store in Pakistan."
+      },
+      {
+        name: "ali.raza.official",
+        rating: 5,
+        tag: "Named Custom APK",
+        text: "Apne naam aur photo wala custom APK banwaya hai, design aur speed kamaal ki hai. Love from Lahore!"
+      },
+      {
+        name: "bilal_khan_99",
+        rating: 4,
+        tag: "TikTok 20K Pack",
+        text: "TikTok followers aur ForYou views bohat fast complete hue. Price bhi baqi sab se munasib hai."
+      },
+      {
+        name: "usman_dev_pk",
+        rating: 5,
+        tag: "Admin Panel Web",
+        text: "NAQASH TECH ne meri apni digital store website aur admin panel bana kar diya, bilkul VIP cyberpunk look hai!"
+      }
+    ];
+
+    const reviewsRow2 = [
+      {
+        name: "ayesha_edits_pk",
+        rating: 5,
+        tag: "WhatsApp Unban",
+        text: "Mera permanent ban WhatsApp number Naqash bhai ne sirf 2 ghante mein unban karwa diya. 100% real work!"
+      },
+      {
+        name: "fahad_8bp_king",
+        rating: 5,
+        tag: "8 Ball Pool Cues",
+        text: "8 Ball Pool ki legendary cues wali ID buy ki, bina kisi issue ke deal done hui. Highly recommended!"
+      },
+      {
+        name: "daniyal_cyber",
+        rating: 5,
+        tag: "Dark GPT Access",
+        text: "Access of Dark GPT liya hai Naqash bhai se, coding aur automation scripts mein bohot zabardast kaam kar raha hai."
+      },
+      {
+        name: "fatima_digital",
+        rating: 4,
+        tag: "Simple Website",
+        text: "Sirf Rs. 2500 mein itni pyari responsive portfolio website bana kar di, delivery time bhi bohot fast tha!"
+      },
+      {
+        name: "kamran_mirza",
+        rating: 5,
+        tag: "NADRA & Digital",
+        text: "Attock Mirza ki shaan Naqash Tech! Har digital kaam foran aur imandari se hota hai."
+      }
+    ];
+
+    function buildReviewCard(rev) {
+      const stars = "★".repeat(rev.rating) + "☆".repeat(5 - rev.rating);
+      return `
+        <div class="w-72 sm:w-80 flex-shrink-0 glass-card rounded-3xl p-4 border border-slate-700/80">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2.5">
+              <div class="p-[2px] rounded-full bg-gradient-to-tr from-amber-400 via-pink-500 to-purple-600">
+                <div class="w-9 h-9 rounded-full bg-slate-950 flex items-center justify-center font-orbitron font-bold text-xs text-white uppercase">
+                  ${rev.name.slice(0, 2)}
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1">
+                  <span class="font-semibold text-xs text-white">${rev.name}</span>
+                  <i class="fa-solid fa-circle-check text-[11px] text-cyan-400"></i>
+                </div>
+                <span class="font-mono text-[10px] text-emerald-400">${rev.tag}</span>
+              </div>
+            </div>
+            <span class="text-amber-400 text-xs tracking-tighter">${stars}</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            "${rev.text}"
+          </p>
+        </div>
+      `;
+    }
+
+    function renderReviewsMarquee() {
+      const track1 = document.getElementById("reviews-track-row1");
+      const track2 = document.getElementById("reviews-track-row2");
+
+      track1.innerHTML = [...reviewsRow1, ...reviewsRow1].map(buildReviewCard).join("");
+      track2.innerHTML = [...reviewsRow2, ...reviewsRow2].map(buildReviewCard).join("");
+    }
+
+    // 10. CLIPBOARD & MINI ALERT HELPER
+    function copyText(text, msg) {
+      const tempInput = document.createElement("input");
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand("copy");
+      document.body.removeChild(tempInput);
+      showMiniAlert(msg);
+    }
+
+    function showMiniAlert(text) {
+      const alertBox = document.getElementById("mini-alert");
+      alertBox.textContent = text;
+      alertBox.classList.remove("opacity-0");
+      setTimeout(() => {
+        alertBox.classList.add("opacity-0");
+      }, 2200);
+    }
+
+    // INITIALIZE ON LOAD
+    window.addEventListener("DOMContentLoaded", () => {
+      typeRoleLoop();
+      renderProducts();
+      updateCartUI();
+      renderReviewsMarquee();
+
+      // First popup after 3 seconds, then automatically every 10 seconds
+      setTimeout(triggerLivePurchasePopup, 3000);
+      setInterval(triggerLivePurchasePopup, 10000);
+    });
+  </script>
+</body>
+</html>
